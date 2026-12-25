@@ -417,8 +417,8 @@ $$('.menu-card').forEach(b => b.addEventListener('click', () => {
   $$('.menu-card').forEach(x => x.classList.toggle('is-active', x === b));
   const v = b.dataset.go;
   if (v === 'quran') { renderSurahList(); go('quran'); }
-  else if (v === 'morning') { renderAdhkar('morning'); go('morning'); }
-  else if (v === 'evening') { renderAdhkar('evening'); go('evening'); }
+  else if (v === 'morning') { renderAdhkar('morning'); go('adhkar', ADHKAR.morning.title); }
+  else if (v === 'evening') { renderAdhkar('evening'); go('adhkar', ADHKAR.evening.title); }
   else if (v === 'tasbih') { go('tasbih'); }
 }));
 
